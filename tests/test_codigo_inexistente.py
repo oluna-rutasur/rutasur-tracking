@@ -18,7 +18,7 @@ def test_codigo_inexistente_devuelve_404_con_mensaje_claro():
 
     assert respuesta.json()["detail"] == (
 
-        "No encontramos un envío con el código LIM-99999."
+        "No encontramos un envío con el código LIM-99999. "
 
         "Revisa el código e inténtalo de nuevo."
 
